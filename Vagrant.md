@@ -10,9 +10,9 @@ To save vagrant package with a specific name use following otherwise "package.bo
 
 To pass options to puppet from vagrant:
 
-`config.vm.provision :puppet, :options => ['--verbose', '--someotheroption'] do |puppet|`
-  `puppet.manifests_path = "manifests"`
-  `puppet.manifest_file = "default.pp"`
-`end`
+> config.vm.provision :puppet, :options => ['--verbose', '--someotheroption'] do |puppet|
+>   puppet.manifests_path = "manifests"
+>   puppet.manifest_file = "default.pp"
+> end
 
 http://joelclermont.com/2012/12/25/pass-puppet-command-line-options-with-vagrant/
