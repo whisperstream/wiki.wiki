@@ -6,5 +6,5 @@ i.e. SOMEVAR="abc" vagrant up
 
 To save vagrant package with a specific name use following otherwise "package.box" is the default 
 
-vagrant package --base vagrant-ubuntu64 --name vagrant-ubuntu64
+vagrant package --base vagrant-ubuntu64 --output vagrant-ubuntu64
 
