@@ -5,3 +5,5 @@ Welcome to the wiki wiki!
 [[Puppet]]
 
 [[VirtualBox]]
+
+[[Vertica]]
